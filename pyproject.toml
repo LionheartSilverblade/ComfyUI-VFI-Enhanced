@@ -1,6 +1,6 @@
 [project]
 name = "vfi-enhanced"
-description = "Video Frame Interpolation nodes for ComfyUI using RIFE (Real-Time Intermediate Flow Estimation) with support for fractional multiplier (e.g. with 24 fps source, 1.25x to 30 fps, 2.5x to 60 fps)."
+description = "Video Frame Interpolation nodes for ComfyUI using RIFE (Real-Time Intermediate Flow Estimation) with support for fractional multiplier (e.g. with 24 fps source, 1.25x to 30 fps, 2.5x to 60 fps). Optional TensorRT backend is supported for faster processing."
 version = "1.2.1"
 license = { text = "MIT License" }
 dynamic = ["dependencies"]
@@ -14,3 +14,4 @@ Repository = "https://github.com/LionheartSilverblade/ComfyUI-VFI-Enhanced"
 [tool.comfy]
 PublisherId = "lionheart-silverblade"
 DisplayName = "VFI Enhanced"
+Icon = "https://raw.githubusercontent.com/LionheartSilverblade/ComfyUI-VFI-Enhanced/refs/heads/main/media/icon.png"

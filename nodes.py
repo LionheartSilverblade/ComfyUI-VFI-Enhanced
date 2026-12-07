@@ -135,7 +135,7 @@ class RIFEInterpolation:
                         "max": 120.0,
                         "step": 0.1,
                         "display": "number",
-                        "tooltip": "Source video frame rate",
+                        "tooltip": "Source video frame rate.",
                     },
                 ),
                 "target_fps": (
@@ -146,7 +146,7 @@ class RIFEInterpolation:
                         "max": 240.0,
                         "step": 0.1,
                         "display": "number",
-                        "tooltip": "Target frame rate after interpolation",
+                        "tooltip": "Target frame rate after interpolation.",
                     },
                 ),
                 "scale": (
@@ -157,20 +157,20 @@ class RIFEInterpolation:
                         "max": 4.0,
                         "step": 0.25,
                         "display": "number",
-                        "tooltip": "Processing scale factor. Lower values process faster but may reduce quality",
+                        "tooltip": "Processing scale factor. Lower values process faster but may reduce quality.",
                     },
                 ),
             },
             "optional": {
                 "model_name": (
                     ["rife_v4.26.safetensors"],
-                    {"default": "rife_v4.26.safetensors", "tooltip": "RIFE model to use for interpolation"},
+                    {"default": "rife_v4.26.safetensors", "tooltip": "RIFE model to use for interpolation."},
                 ),
                 "backend": (
                     backend_options,
                     {
                         "default": "pytorch",
-                        "tooltip": "TensorRT uses the precision selected by use_fp16 and caches engines by precision, resolution, scale, and batch profile",
+                        "tooltip": "Uses ComfyUI's default PyTorch backend, or TensorRT if the required dependencies are installed. TensorRT is typically faster but requires additional setup.",
                     },
                 ),
                 "batch_size": (
@@ -181,14 +181,14 @@ class RIFEInterpolation:
                         "max": 32,
                         "step": 1,
                         "display": "number",
-                        "tooltip": "Number of frames to process in parallel. Higher values are faster but use more VRAM",
+                        "tooltip": "Number of frames to process in parallel. Higher values are typically faster but use more VRAM.",
                     },
                 ),
                 "use_fp16": (
                     "BOOLEAN",
                     {
                         "default": True,
-                        "tooltip": "Use FP16 with PyTorch or TensorRT; TensorRT uses FP32 when disabled",
+                        "tooltip": "Use half-precision FP16 when enabled. Uses full-precision FP32 when disabled.",
                     },
                 ),
             },
@@ -201,7 +201,7 @@ class RIFEInterpolation:
 
     CATEGORY = "image/animation"
 
-    DESCRIPTION = "Interpolate video frames using RIFE (Real-Time Intermediate Flow Estimation) to increase frame rate"
+    DESCRIPTION = "Interpolate video frames using RIFE (Real-Time Intermediate Flow Estimation) to increase frame rate."
 
     def interpolate(
         self,

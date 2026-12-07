@@ -23,7 +23,7 @@ This fork adds further enhancements. These enhancements are developed with Micro
   - Only RIFE v4.26 is supported currently; the other versions are not tested.
 - Improved processing speed.
   - Fixed FP16 batched inference instead of serial inference.
-  - No longer calls no longer calls `torch.cuda.empty_cache()` after every batch.
+  - No longer calls `torch.cuda.empty_cache()` after every batch.
   - Applied channels-last to CUDA FP16 path.
 - Support TensorRT backend as an alternative to the default PyTorch backend.
   - This should generally improve processing speed when the TensorRT engine is compiled after the first run.
